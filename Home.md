@@ -2,7 +2,7 @@ Welcome to the DnataRepo wiki!
 
 This project is mobile solution for GRC. 
 
-**Prerequisites ** 
+Prerequisites:
 Cordova
 React-tools
 Android-SDK 
